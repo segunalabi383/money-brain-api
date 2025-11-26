@@ -1,0 +1,11 @@
+Task,Estimated Time (minutes),Actual Time (minutes)
+Planning and Database Design,30,
+Create Migrations,45,
+Create Models and Relationships,30,
+Create Controllers with Authorization,90,
+Set up API Routes,20,
+Create Database Seeders,30,
+Update README,15,
+Testing and Bug Fixes,40,
+Total,300,
+
